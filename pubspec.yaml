@@ -16,7 +16,7 @@ dependencies:
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: b4ba0905f80b604879db55a10ccea25e66ae1071
+      ref: f566fe4d01de4486da7828e9ce93afe5ec2b262b
 
 dependency_overrides:
   studio_core:
